@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+/data/
+/models/
+/runs/
+/results/
+/deployment/results/
+/qnli_orin/
+*.zip

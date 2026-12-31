@@ -1,0 +1,10 @@
+# Training environment (Python 3.12). Use CUDA builds of PyTorch and torchvision.
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.53.3
+tokenizers==0.21.4
+huggingface-hub==0.35.1
+numpy==2.2.6
+scipy==1.16.2
+pyarrow==23.0.1
+requests==2.32.5

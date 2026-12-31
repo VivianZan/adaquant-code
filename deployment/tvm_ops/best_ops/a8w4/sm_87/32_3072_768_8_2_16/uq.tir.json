@@ -1,0 +1,4894 @@
+{
+  "root": 1, 
+  "nodes": [
+    {
+      "type_key": ""
+    }, 
+    {
+      "type_key": "tir.PrimFunc", 
+      "attrs": {
+        "_checked_type_": "702", 
+        "attrs": "697", 
+        "body": "24", 
+        "buffer_map": "696", 
+        "params": "2", 
+        "ret_type": "694", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [3, 6, 9, 12, 15, 18, 21]
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "handle", 
+        "name": "4", 
+        "span": "0", 
+        "type_annotation": "5"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "mask_handle"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "handle"}
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "handle", 
+        "name": "7", 
+        "span": "0", 
+        "type_annotation": "8"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "a_handle"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "handle"}
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "handle", 
+        "name": "10", 
+        "span": "0", 
+        "type_annotation": "11"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "w_handle"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "handle"}
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "handle", 
+        "name": "13", 
+        "span": "0", 
+        "type_annotation": "14"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "partial_handle"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "handle"}
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "handle", 
+        "name": "16", 
+        "span": "0", 
+        "type_annotation": "17"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "pq_ratio_handle"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "handle"}
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "handle", 
+        "name": "19", 
+        "span": "0", 
+        "type_annotation": "20"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "uq_ratio_handle"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "handle"}
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "handle", 
+        "name": "22", 
+        "span": "0", 
+        "type_annotation": "23"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "out_handle"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "handle"}
+    }, 
+    {
+      "type_key": "tir.BlockRealize", 
+      "attrs": {
+        "block": "27", 
+        "iter_values": "25", 
+        "predicate": "26"
+      }
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "bool", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "tir.Block", 
+      "attrs": {
+        "alloc_buffers": "691", 
+        "annotations": "693", 
+        "body": "32", 
+        "init": "0", 
+        "iter_vars": "28", 
+        "match_buffers": "692", 
+        "name_hint": "31", 
+        "reads": "29", 
+        "writes": "30"
+      }
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "root"
+    }, 
+    {
+      "type_key": "tir.For", 
+      "attrs": {
+        "annotations": "690", 
+        "body": "38", 
+        "extent": "37", 
+        "kind": "4", 
+        "loop_var": "33", 
+        "min": "36", 
+        "span": "0", 
+        "thread_binding": "686"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "34", 
+        "span": "0", 
+        "type_annotation": "35"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "j_0"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "8"
+      }
+    }, 
+    {
+      "type_key": "tir.For", 
+      "attrs": {
+        "annotations": "685", 
+        "body": "44", 
+        "extent": "43", 
+        "kind": "4", 
+        "loop_var": "39", 
+        "min": "42", 
+        "span": "0", 
+        "thread_binding": "681"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "40", 
+        "span": "0", 
+        "type_annotation": "41"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "i_0"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "2"
+      }
+    }, 
+    {
+      "type_key": "tir.For", 
+      "attrs": {
+        "annotations": "680", 
+        "body": "50", 
+        "extent": "49", 
+        "kind": "4", 
+        "loop_var": "45", 
+        "min": "48", 
+        "span": "0", 
+        "thread_binding": "676"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "46", 
+        "span": "0", 
+        "type_annotation": "47"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "i_1_lane_fused"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "256"
+      }
+    }, 
+    {
+      "type_key": "tir.SeqStmt", 
+      "attrs": {
+        "seq": "51", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [52, 141, 486]
+    }, 
+    {
+      "type_key": "tir.For", 
+      "attrs": {
+        "annotations": "140", 
+        "body": "58", 
+        "extent": "57", 
+        "kind": "0", 
+        "loop_var": "53", 
+        "min": "56", 
+        "span": "0", 
+        "thread_binding": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "54", 
+        "span": "0", 
+        "type_annotation": "55"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "j_1_init"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "3"
+      }
+    }, 
+    {
+      "type_key": "tir.BlockRealize", 
+      "attrs": {
+        "block": "71", 
+        "iter_values": "59", 
+        "predicate": "70"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [60, 65, 68]
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "61", 
+        "b": "63", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "39", 
+        "b": "62", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "8"
+      }
+    }, 
+    {
+      "type_key": "tir.FloorDiv", 
+      "attrs": {
+        "a": "45", 
+        "b": "64", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "66", 
+        "b": "53", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "33", 
+        "b": "67", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "3"
+      }
+    }, 
+    {
+      "type_key": "tir.FloorMod", 
+      "attrs": {
+        "a": "45", 
+        "b": "69", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "bool", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "tir.Block", 
+      "attrs": {
+        "alloc_buffers": "137", 
+        "annotations": "139", 
+        "body": "124", 
+        "init": "0", 
+        "iter_vars": "72", 
+        "match_buffers": "138", 
+        "name_hint": "123", 
+        "reads": "97", 
+        "writes": "98"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [73, 81, 89]
+    }, 
+    {
+      "type_key": "tir.IterVar", 
+      "attrs": {
+        "dom": "74", 
+        "iter_type": "0", 
+        "span": "0", 
+        "thread_tag": "80", 
+        "var": "77"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "76", 
+        "min": "75", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "16"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "78", 
+        "span": "0", 
+        "type_annotation": "79"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "r"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "runtime.String"
+    }, 
+    {
+      "type_key": "tir.IterVar", 
+      "attrs": {
+        "dom": "82", 
+        "iter_type": "0", 
+        "span": "0", 
+        "thread_tag": "88", 
+        "var": "85"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "84", 
+        "min": "83", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "24"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "86", 
+        "span": "0", 
+        "type_annotation": "87"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "c"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "runtime.String"
+    }, 
+    {
+      "type_key": "tir.IterVar", 
+      "attrs": {
+        "dom": "90", 
+        "iter_type": "0", 
+        "span": "0", 
+        "thread_tag": "96", 
+        "var": "93"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "92", 
+        "min": "91", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "94", 
+        "span": "0", 
+        "type_annotation": "95"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "z"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "runtime.String"
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [99]
+    }, 
+    {
+      "type_key": "tir.BufferRegion", 
+      "attrs": {
+        "buffer": "100", 
+        "region": "114"
+      }
+    }, 
+    {
+      "type_key": "tir.Buffer", 
+      "attrs": {
+        "axis_separators": "111", 
+        "buffer_type": "1", 
+        "data": "101", 
+        "data_alignment": "64", 
+        "dtype": "int32", 
+        "elem_offset": "112", 
+        "name": "113", 
+        "offset_factor": "1", 
+        "shape": "106", 
+        "span": "0", 
+        "strides": "110"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "handle", 
+        "name": "102", 
+        "span": "0", 
+        "type_annotation": "103"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "sums_local"
+    }, 
+    {
+      "type_key": "PointerType", 
+      "attrs": {
+        "element_type": "104", 
+        "storage_scope": "105"
+      }
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "local"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [107, 108, 109]
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "24"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "sums_local"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [115, 119, 121]
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "118", 
+        "min": "116", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "77", 
+        "b": "117", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "2"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "2"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "120", 
+        "min": "85", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "122", 
+        "min": "93", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "gemm_init"
+    }, 
+    {
+      "type_key": "tir.For", 
+      "attrs": {
+        "annotations": "136", 
+        "body": "130", 
+        "extent": "129", 
+        "kind": "3", 
+        "loop_var": "125", 
+        "min": "128", 
+        "span": "0", 
+        "thread_binding": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "126", 
+        "span": "0", 
+        "type_annotation": "127"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "p"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "2"
+      }
+    }, 
+    {
+      "type_key": "tir.BufferStore", 
+      "attrs": {
+        "buffer": "100", 
+        "indices": "132", 
+        "predicate": "0", 
+        "span": "0", 
+        "value": "131"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [133, 85, 93]
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "134", 
+        "b": "125", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "77", 
+        "b": "135", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "2"
+      }
+    }, 
+    {
+      "type_key": "Map"
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Map"
+    }, 
+    {
+      "type_key": "Map"
+    }, 
+    {
+      "type_key": "tir.For", 
+      "attrs": {
+        "annotations": "485", 
+        "body": "147", 
+        "extent": "146", 
+        "kind": "0", 
+        "loop_var": "142", 
+        "min": "145", 
+        "span": "0", 
+        "thread_binding": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "143", 
+        "span": "0", 
+        "type_annotation": "144"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "g_0"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "6"
+      }
+    }, 
+    {
+      "type_key": "tir.SeqStmt", 
+      "attrs": {
+        "seq": "148", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [149, 260]
+    }, 
+    {
+      "type_key": "tir.BlockRealize", 
+      "attrs": {
+        "block": "159", 
+        "iter_values": "150", 
+        "predicate": "158"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [151, 142, 156]
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "152", 
+        "b": "154", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "39", 
+        "b": "153", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "8"
+      }
+    }, 
+    {
+      "type_key": "tir.FloorDiv", 
+      "attrs": {
+        "a": "45", 
+        "b": "155", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "tir.FloorMod", 
+      "attrs": {
+        "a": "45", 
+        "b": "157", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "bool", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "tir.Block", 
+      "attrs": {
+        "alloc_buffers": "257", 
+        "annotations": "259", 
+        "body": "231", 
+        "init": "0", 
+        "iter_vars": "160", 
+        "match_buffers": "258", 
+        "name_hint": "230", 
+        "reads": "185", 
+        "writes": "207"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [161, 169, 177]
+    }, 
+    {
+      "type_key": "tir.IterVar", 
+      "attrs": {
+        "dom": "162", 
+        "iter_type": "0", 
+        "span": "0", 
+        "thread_tag": "168", 
+        "var": "165"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "164", 
+        "min": "163", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "16"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "166", 
+        "span": "0", 
+        "type_annotation": "167"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "r"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "runtime.String"
+    }, 
+    {
+      "type_key": "tir.IterVar", 
+      "attrs": {
+        "dom": "170", 
+        "iter_type": "0", 
+        "span": "0", 
+        "thread_tag": "176", 
+        "var": "173"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "172", 
+        "min": "171", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "6"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "174", 
+        "span": "0", 
+        "type_annotation": "175"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "b"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "runtime.String"
+    }, 
+    {
+      "type_key": "tir.IterVar", 
+      "attrs": {
+        "dom": "178", 
+        "iter_type": "0", 
+        "span": "0", 
+        "thread_tag": "184", 
+        "var": "181"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "180", 
+        "min": "179", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "182", 
+        "span": "0", 
+        "type_annotation": "183"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "z"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "runtime.String"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [186]
+    }, 
+    {
+      "type_key": "tir.BufferRegion", 
+      "attrs": {
+        "buffer": "187", 
+        "region": "199"
+      }
+    }, 
+    {
+      "type_key": "tir.Buffer", 
+      "attrs": {
+        "axis_separators": "197", 
+        "buffer_type": "1", 
+        "data": "188", 
+        "data_alignment": "64", 
+        "dtype": "int8", 
+        "elem_offset": "198", 
+        "name": "189", 
+        "offset_factor": "1", 
+        "shape": "193", 
+        "span": "0", 
+        "strides": "196"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "handle", 
+        "name": "189", 
+        "span": "0", 
+        "type_annotation": "190"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "mask"
+    }, 
+    {
+      "type_key": "PointerType", 
+      "attrs": {
+        "element_type": "191", 
+        "storage_scope": "192"
+      }
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int8"}
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "global"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [194, 195]
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "16"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "192"
+      }
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [200, 202]
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "201", 
+        "min": "165", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "206", 
+        "min": "203", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "204", 
+        "b": "181", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "173", 
+        "b": "205", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [208]
+    }, 
+    {
+      "type_key": "tir.BufferRegion", 
+      "attrs": {
+        "buffer": "209", 
+        "region": "223"
+      }
+    }, 
+    {
+      "type_key": "tir.Buffer", 
+      "attrs": {
+        "axis_separators": "220", 
+        "buffer_type": "1", 
+        "data": "210", 
+        "data_alignment": "64", 
+        "dtype": "uint32", 
+        "elem_offset": "221", 
+        "name": "222", 
+        "offset_factor": "1", 
+        "shape": "215", 
+        "span": "0", 
+        "strides": "219"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "handle", 
+        "name": "211", 
+        "span": "0", 
+        "type_annotation": "212"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "bits_local"
+    }, 
+    {
+      "type_key": "PointerType", 
+      "attrs": {
+        "element_type": "213", 
+        "storage_scope": "214"
+      }
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "uint32"}
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "local"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [216, 217, 218]
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "16"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "6"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "bits_local"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [224, 226, 228]
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "225", 
+        "min": "165", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "227", 
+        "min": "173", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "229", 
+        "min": "181", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "ballot"
+    }, 
+    {
+      "type_key": "tir.LetStmt", 
+      "attrs": {
+        "body": "248", 
+        "span": "0", 
+        "value": "235", 
+        "var": "232"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "bool", 
+        "name": "233", 
+        "span": "0", 
+        "type_annotation": "234"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "enabled"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "bool"}
+    }, 
+    {
+      "type_key": "tir.Call", 
+      "attrs": {
+        "args": "237", 
+        "dtype": "bool", 
+        "op": "236", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Op", 
+      "repr_str": "tir.if_then_else"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [238, 243, 247]
+    }, 
+    {
+      "type_key": "tir.LT", 
+      "attrs": {
+        "a": "239", 
+        "b": "242", 
+        "dtype": "bool", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "240", 
+        "b": "181", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "173", 
+        "b": "241", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "192"
+      }
+    }, 
+    {
+      "type_key": "tir.EQ", 
+      "attrs": {
+        "a": "244", 
+        "b": "246", 
+        "dtype": "bool", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.BufferLoad", 
+      "attrs": {
+        "buffer": "187", 
+        "dtype": "int8", 
+        "indices": "245", 
+        "predicate": "0", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [165, 203]
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int8", 
+        "span": "0", 
+        "value": "-1"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "bool", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.BufferStore", 
+      "attrs": {
+        "buffer": "209", 
+        "indices": "256", 
+        "predicate": "0", 
+        "span": "0", 
+        "value": "249"
+      }
+    }, 
+    {
+      "type_key": "tir.Call", 
+      "attrs": {
+        "args": "251", 
+        "dtype": "uint32", 
+        "op": "250", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Op", 
+      "repr_str": "tir.call_pure_extern"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [252, 254, 255]
+    }, 
+    {
+      "type_key": "tir.StringImm", 
+      "attrs": {
+        "dtype": "handle", 
+        "span": "0", 
+        "value": "253"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "__ballot_sync"
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "uint32", 
+        "span": "0", 
+        "value": "4294967295"
+      }
+    }, 
+    {
+      "type_key": "tir.Cast", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "232"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [165, 173, 181]
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Map"
+    }, 
+    {
+      "type_key": "tir.For", 
+      "attrs": {
+        "annotations": "484", 
+        "body": "266", 
+        "extent": "265", 
+        "kind": "0", 
+        "loop_var": "261", 
+        "min": "264", 
+        "span": "0", 
+        "thread_binding": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "262", 
+        "span": "0", 
+        "type_annotation": "263"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "g_1_0"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "tir.For", 
+      "attrs": {
+        "annotations": "483", 
+        "body": "272", 
+        "extent": "271", 
+        "kind": "3", 
+        "loop_var": "267", 
+        "min": "270", 
+        "span": "0", 
+        "thread_binding": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "268", 
+        "span": "0", 
+        "type_annotation": "269"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "g_1_1"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "tir.For", 
+      "attrs": {
+        "annotations": "482", 
+        "body": "275", 
+        "extent": "57", 
+        "kind": "3", 
+        "loop_var": "273", 
+        "min": "56", 
+        "span": "0", 
+        "thread_binding": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "274", 
+        "span": "0", 
+        "type_annotation": "55"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "j_1"
+    }, 
+    {
+      "type_key": "tir.BlockRealize", 
+      "attrs": {
+        "block": "285", 
+        "iter_values": "276", 
+        "predicate": "284"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [60, 277, 68, 278]
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "66", 
+        "b": "273", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "279", 
+        "b": "267", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "280", 
+        "b": "282", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "142", 
+        "b": "281", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "261", 
+        "b": "283", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "bool", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "tir.Block", 
+      "attrs": {
+        "alloc_buffers": "480", 
+        "annotations": "139", 
+        "body": "370", 
+        "init": "0", 
+        "iter_vars": "286", 
+        "match_buffers": "481", 
+        "name_hint": "369", 
+        "reads": "304", 
+        "writes": "368"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [287, 290, 293, 296]
+    }, 
+    {
+      "type_key": "tir.IterVar", 
+      "attrs": {
+        "dom": "74", 
+        "iter_type": "0", 
+        "span": "0", 
+        "thread_tag": "80", 
+        "var": "288"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "289", 
+        "span": "0", 
+        "type_annotation": "79"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "r"
+    }, 
+    {
+      "type_key": "tir.IterVar", 
+      "attrs": {
+        "dom": "82", 
+        "iter_type": "0", 
+        "span": "0", 
+        "thread_tag": "88", 
+        "var": "291"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "292", 
+        "span": "0", 
+        "type_annotation": "87"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "c"
+    }, 
+    {
+      "type_key": "tir.IterVar", 
+      "attrs": {
+        "dom": "90", 
+        "iter_type": "0", 
+        "span": "0", 
+        "thread_tag": "96", 
+        "var": "294"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "295", 
+        "span": "0", 
+        "type_annotation": "95"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "z"
+    }, 
+    {
+      "type_key": "tir.IterVar", 
+      "attrs": {
+        "dom": "297", 
+        "iter_type": "2", 
+        "span": "0", 
+        "thread_tag": "303", 
+        "var": "300"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "299", 
+        "min": "298", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "192"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "301", 
+        "span": "0", 
+        "type_annotation": "302"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "b"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "runtime.String"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [305, 311, 321, 346]
+    }, 
+    {
+      "type_key": "tir.BufferRegion", 
+      "attrs": {
+        "buffer": "100", 
+        "region": "306"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [307, 309, 310]
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "118", 
+        "min": "308", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "288", 
+        "b": "117", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "120", 
+        "min": "291", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "122", 
+        "min": "294", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.BufferRegion", 
+      "attrs": {
+        "buffer": "209", 
+        "region": "312"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [313, 315, 319]
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "314", 
+        "min": "288", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "318", 
+        "min": "316", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.FloorDiv", 
+      "attrs": {
+        "a": "300", 
+        "b": "317", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "320", 
+        "min": "294", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "tir.BufferRegion", 
+      "attrs": {
+        "buffer": "322", 
+        "region": "335"
+      }
+    }, 
+    {
+      "type_key": "tir.Buffer", 
+      "attrs": {
+        "axis_separators": "333", 
+        "buffer_type": "1", 
+        "data": "323", 
+        "data_alignment": "64", 
+        "dtype": "int32", 
+        "elem_offset": "334", 
+        "name": "324", 
+        "offset_factor": "1", 
+        "shape": "328", 
+        "span": "0", 
+        "strides": "332"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "handle", 
+        "name": "324", 
+        "span": "0", 
+        "type_annotation": "325"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "w"
+    }, 
+    {
+      "type_key": "PointerType", 
+      "attrs": {
+        "element_type": "326", 
+        "storage_scope": "327"
+      }
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "global"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [329, 330, 331]
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "192"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "768"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "2"
+      }
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [336, 338, 343]
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "337", 
+        "min": "300", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "342", 
+        "min": "339", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "340", 
+        "b": "294", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "291", 
+        "b": "341", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "345", 
+        "min": "344", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "2"
+      }
+    }, 
+    {
+      "type_key": "tir.BufferRegion", 
+      "attrs": {
+        "buffer": "347", 
+        "region": "359"
+      }
+    }, 
+    {
+      "type_key": "tir.Buffer", 
+      "attrs": {
+        "axis_separators": "357", 
+        "buffer_type": "1", 
+        "data": "348", 
+        "data_alignment": "64", 
+        "dtype": "int8", 
+        "elem_offset": "358", 
+        "name": "349", 
+        "offset_factor": "1", 
+        "shape": "353", 
+        "span": "0", 
+        "strides": "356"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "handle", 
+        "name": "349", 
+        "span": "0", 
+        "type_annotation": "350"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "a"
+    }, 
+    {
+      "type_key": "PointerType", 
+      "attrs": {
+        "element_type": "351", 
+        "storage_scope": "352"
+      }
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int8"}
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "global"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [354, 355]
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "3072"
+      }
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [360, 364]
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "363", 
+        "min": "361", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "288", 
+        "b": "362", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "2"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "2"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "367", 
+        "min": "365", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "300", 
+        "b": "366", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "16"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "16"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [305]
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "gemm_update"
+    }, 
+    {
+      "type_key": "tir.LetStmt", 
+      "attrs": {
+        "body": "386", 
+        "span": "0", 
+        "value": "374", 
+        "var": "371"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "uint32", 
+        "name": "372", 
+        "span": "0", 
+        "type_annotation": "373"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "active"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "uint32"}
+    }, 
+    {
+      "type_key": "tir.Call", 
+      "attrs": {
+        "args": "376", 
+        "dtype": "uint32", 
+        "op": "375", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Op", 
+      "repr_str": "tir.bitwise_and"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [377, 379]
+    }, 
+    {
+      "type_key": "tir.BufferLoad", 
+      "attrs": {
+        "buffer": "209", 
+        "dtype": "uint32", 
+        "indices": "378", 
+        "predicate": "0", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [288, 316, 294]
+    }, 
+    {
+      "type_key": "tir.Call", 
+      "attrs": {
+        "args": "381", 
+        "dtype": "uint32", 
+        "op": "380", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Op", 
+      "repr_str": "tir.shift_left"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [382, 383]
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "uint32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "tir.Cast", 
+      "attrs": {
+        "dtype": "uint32", 
+        "span": "0", 
+        "value": "384"
+      }
+    }, 
+    {
+      "type_key": "tir.FloorMod", 
+      "attrs": {
+        "a": "300", 
+        "b": "385", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "tir.IfThenElse", 
+      "attrs": {
+        "condition": "387", 
+        "else_case": "0", 
+        "span": "0", 
+        "then_case": "395"
+      }
+    }, 
+    {
+      "type_key": "tir.And", 
+      "attrs": {
+        "a": "388", 
+        "b": "393", 
+        "dtype": "bool", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.LT", 
+      "attrs": {
+        "a": "389", 
+        "b": "392", 
+        "dtype": "bool", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "390", 
+        "b": "294", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "291", 
+        "b": "391", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "768"
+      }
+    }, 
+    {
+      "type_key": "tir.NE", 
+      "attrs": {
+        "a": "371", 
+        "b": "394", 
+        "dtype": "bool", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "uint32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.For", 
+      "attrs": {
+        "annotations": "479", 
+        "body": "400", 
+        "extent": "399", 
+        "kind": "3", 
+        "loop_var": "396", 
+        "min": "344", 
+        "span": "0", 
+        "thread_binding": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "397", 
+        "span": "0", 
+        "type_annotation": "398"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "q"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "2"
+      }
+    }, 
+    {
+      "type_key": "tir.LetStmt", 
+      "attrs": {
+        "body": "409", 
+        "span": "0", 
+        "value": "404", 
+        "var": "401"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "uint32", 
+        "name": "402", 
+        "span": "0", 
+        "type_annotation": "403"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "word"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "uint32"}
+    }, 
+    {
+      "type_key": "tir.Call", 
+      "attrs": {
+        "args": "406", 
+        "dtype": "uint32", 
+        "op": "405", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Op", 
+      "repr_str": "tir.reinterpret"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [407]
+    }, 
+    {
+      "type_key": "tir.BufferLoad", 
+      "attrs": {
+        "buffer": "322", 
+        "dtype": "int32", 
+        "indices": "408", 
+        "predicate": "0", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [300, 339, 396]
+    }, 
+    {
+      "type_key": "tir.For", 
+      "attrs": {
+        "annotations": "478", 
+        "body": "415", 
+        "extent": "414", 
+        "kind": "3", 
+        "loop_var": "410", 
+        "min": "413", 
+        "span": "0", 
+        "thread_binding": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "411", 
+        "span": "0", 
+        "type_annotation": "412"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "h"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "2"
+      }
+    }, 
+    {
+      "type_key": "tir.LetStmt", 
+      "attrs": {
+        "body": "431", 
+        "span": "0", 
+        "value": "419", 
+        "var": "416"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "417", 
+        "span": "0", 
+        "type_annotation": "418"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "v"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "tir.Call", 
+      "attrs": {
+        "args": "420", 
+        "dtype": "int32", 
+        "op": "405", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [421]
+    }, 
+    {
+      "type_key": "tir.Call", 
+      "attrs": {
+        "args": "422", 
+        "dtype": "uint32", 
+        "op": "375", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [423, 430]
+    }, 
+    {
+      "type_key": "tir.Call", 
+      "attrs": {
+        "args": "424", 
+        "dtype": "uint32", 
+        "op": "380", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [401, 425]
+    }, 
+    {
+      "type_key": "tir.Cast", 
+      "attrs": {
+        "dtype": "uint32", 
+        "span": "0", 
+        "value": "426"
+      }
+    }, 
+    {
+      "type_key": "tir.Sub", 
+      "attrs": {
+        "a": "427", 
+        "b": "428", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "4"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "429", 
+        "b": "410", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "4"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "uint32", 
+        "span": "0", 
+        "value": "4042322160"
+      }
+    }, 
+    {
+      "type_key": "tir.For", 
+      "attrs": {
+        "annotations": "477", 
+        "body": "437", 
+        "extent": "436", 
+        "kind": "3", 
+        "loop_var": "432", 
+        "min": "435", 
+        "span": "0", 
+        "thread_binding": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "433", 
+        "span": "0", 
+        "type_annotation": "434"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "p"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "2"
+      }
+    }, 
+    {
+      "type_key": "tir.LetStmt", 
+      "attrs": {
+        "body": "449", 
+        "span": "0", 
+        "value": "441", 
+        "var": "438"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "439", 
+        "span": "0", 
+        "type_annotation": "440"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "off"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "442", 
+        "b": "447", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "443", 
+        "b": "445", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "300", 
+        "b": "444", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "16"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "396", 
+        "b": "446", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "8"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "410", 
+        "b": "448", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "4"
+      }
+    }, 
+    {
+      "type_key": "tir.LetStmt", 
+      "attrs": {
+        "body": "463", 
+        "span": "0", 
+        "value": "453", 
+        "var": "450"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "451", 
+        "span": "0", 
+        "type_annotation": "452"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "x"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "tir.Call", 
+      "attrs": {
+        "args": "454", 
+        "dtype": "int32", 
+        "op": "405", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [455]
+    }, 
+    {
+      "type_key": "tir.BufferLoad", 
+      "attrs": {
+        "buffer": "347", 
+        "dtype": "int8x4", 
+        "indices": "456", 
+        "predicate": "0", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [457, 460]
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "458", 
+        "b": "432", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "288", 
+        "b": "459", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "2"
+      }
+    }, 
+    {
+      "type_key": "tir.Ramp", 
+      "attrs": {
+        "base": "438", 
+        "dtype": "int32x4", 
+        "lanes": "462", 
+        "span": "0", 
+        "stride": "461"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "4"
+      }
+    }, 
+    {
+      "type_key": "tir.BufferStore", 
+      "attrs": {
+        "buffer": "100", 
+        "indices": "473", 
+        "predicate": "0", 
+        "span": "0", 
+        "value": "464"
+      }
+    }, 
+    {
+      "type_key": "tir.Call", 
+      "attrs": {
+        "args": "465", 
+        "dtype": "int32", 
+        "op": "250", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [466, 450, 416, 468]
+    }, 
+    {
+      "type_key": "tir.StringImm", 
+      "attrs": {
+        "dtype": "handle", 
+        "span": "0", 
+        "value": "467"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "__dp4a"
+    }, 
+    {
+      "type_key": "tir.BufferLoad", 
+      "attrs": {
+        "buffer": "100", 
+        "dtype": "int32", 
+        "indices": "469", 
+        "predicate": "0", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [470, 291, 294]
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "471", 
+        "b": "432", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "288", 
+        "b": "472", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "2"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [474, 291, 294]
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "475", 
+        "b": "432", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "288", 
+        "b": "476", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "2"
+      }
+    }, 
+    {
+      "type_key": "Map"
+    }, 
+    {
+      "type_key": "Map"
+    }, 
+    {
+      "type_key": "Map"
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Map"
+    }, 
+    {
+      "type_key": "Map"
+    }, 
+    {
+      "type_key": "Map"
+    }, 
+    {
+      "type_key": "Map"
+    }, 
+    {
+      "type_key": "tir.For", 
+      "attrs": {
+        "annotations": "675", 
+        "body": "492", 
+        "extent": "491", 
+        "kind": "0", 
+        "loop_var": "487", 
+        "min": "490", 
+        "span": "0", 
+        "thread_binding": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "488", 
+        "span": "0", 
+        "type_annotation": "489"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "ax0"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "2"
+      }
+    }, 
+    {
+      "type_key": "tir.For", 
+      "attrs": {
+        "annotations": "674", 
+        "body": "498", 
+        "extent": "497", 
+        "kind": "0", 
+        "loop_var": "493", 
+        "min": "496", 
+        "span": "0", 
+        "thread_binding": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "494", 
+        "span": "0", 
+        "type_annotation": "495"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "ax1"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "3"
+      }
+    }, 
+    {
+      "type_key": "tir.BlockRealize", 
+      "attrs": {
+        "block": "514", 
+        "iter_values": "499", 
+        "predicate": "513"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [500, 508, 511]
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "501", 
+        "b": "487", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "502", 
+        "b": "504", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "39", 
+        "b": "503", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "16"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "505", 
+        "b": "507", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.FloorDiv", 
+      "attrs": {
+        "a": "45", 
+        "b": "506", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "2"
+      }
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "509", 
+        "b": "493", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "33", 
+        "b": "510", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "3"
+      }
+    }, 
+    {
+      "type_key": "tir.FloorMod", 
+      "attrs": {
+        "a": "45", 
+        "b": "512", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "bool", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "tir.Block", 
+      "attrs": {
+        "alloc_buffers": "671", 
+        "annotations": "673", 
+        "body": "620", 
+        "init": "0", 
+        "iter_vars": "515", 
+        "match_buffers": "672", 
+        "name_hint": "619", 
+        "reads": "540", 
+        "writes": "600"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [516, 524, 532]
+    }, 
+    {
+      "type_key": "tir.IterVar", 
+      "attrs": {
+        "dom": "517", 
+        "iter_type": "0", 
+        "span": "0", 
+        "thread_tag": "523", 
+        "var": "520"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "519", 
+        "min": "518", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "521", 
+        "span": "0", 
+        "type_annotation": "522"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "r"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "runtime.String"
+    }, 
+    {
+      "type_key": "tir.IterVar", 
+      "attrs": {
+        "dom": "525", 
+        "iter_type": "0", 
+        "span": "0", 
+        "thread_tag": "531", 
+        "var": "528"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "527", 
+        "min": "526", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "24"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "529", 
+        "span": "0", 
+        "type_annotation": "530"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "c"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "runtime.String"
+    }, 
+    {
+      "type_key": "tir.IterVar", 
+      "attrs": {
+        "dom": "533", 
+        "iter_type": "0", 
+        "span": "0", 
+        "thread_tag": "539", 
+        "var": "536"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "535", 
+        "min": "534", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "537", 
+        "span": "0", 
+        "type_annotation": "538"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "z"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "runtime.String"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [541, 562, 577, 585]
+    }, 
+    {
+      "type_key": "tir.BufferRegion", 
+      "attrs": {
+        "buffer": "542", 
+        "region": "554"
+      }
+    }, 
+    {
+      "type_key": "tir.Buffer", 
+      "attrs": {
+        "axis_separators": "552", 
+        "buffer_type": "1", 
+        "data": "543", 
+        "data_alignment": "64", 
+        "dtype": "int32", 
+        "elem_offset": "553", 
+        "name": "544", 
+        "offset_factor": "1", 
+        "shape": "548", 
+        "span": "0", 
+        "strides": "551"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "handle", 
+        "name": "544", 
+        "span": "0", 
+        "type_annotation": "545"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "partial"
+    }, 
+    {
+      "type_key": "PointerType", 
+      "attrs": {
+        "element_type": "546", 
+        "storage_scope": "547"
+      }
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "global"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [549, 550]
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "768"
+      }
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [555, 557]
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "556", 
+        "min": "520", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "561", 
+        "min": "558", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "559", 
+        "b": "536", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "528", 
+        "b": "560", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "tir.BufferRegion", 
+      "attrs": {
+        "buffer": "563", 
+        "region": "574"
+      }
+    }, 
+    {
+      "type_key": "tir.Buffer", 
+      "attrs": {
+        "axis_separators": "572", 
+        "buffer_type": "1", 
+        "data": "564", 
+        "data_alignment": "64", 
+        "dtype": "float32", 
+        "elem_offset": "573", 
+        "name": "565", 
+        "offset_factor": "1", 
+        "shape": "569", 
+        "span": "0", 
+        "strides": "571"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "handle", 
+        "name": "565", 
+        "span": "0", 
+        "type_annotation": "566"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "pq_ratio"
+    }, 
+    {
+      "type_key": "PointerType", 
+      "attrs": {
+        "element_type": "567", 
+        "storage_scope": "568"
+      }
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "float32"}
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "global"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [570]
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "768"
+      }
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [575]
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "576", 
+        "min": "558", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "tir.BufferRegion", 
+      "attrs": {
+        "buffer": "100", 
+        "region": "578"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [579, 581, 583]
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "580", 
+        "min": "520", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "582", 
+        "min": "528", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "584", 
+        "min": "536", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "tir.BufferRegion", 
+      "attrs": {
+        "buffer": "586", 
+        "region": "597"
+      }
+    }, 
+    {
+      "type_key": "tir.Buffer", 
+      "attrs": {
+        "axis_separators": "595", 
+        "buffer_type": "1", 
+        "data": "587", 
+        "data_alignment": "64", 
+        "dtype": "float32", 
+        "elem_offset": "596", 
+        "name": "588", 
+        "offset_factor": "1", 
+        "shape": "592", 
+        "span": "0", 
+        "strides": "594"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "handle", 
+        "name": "588", 
+        "span": "0", 
+        "type_annotation": "589"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "uq_ratio"
+    }, 
+    {
+      "type_key": "PointerType", 
+      "attrs": {
+        "element_type": "590", 
+        "storage_scope": "591"
+      }
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "float32"}
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "global"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [593]
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "768"
+      }
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [598]
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "599", 
+        "min": "558", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [601]
+    }, 
+    {
+      "type_key": "tir.BufferRegion", 
+      "attrs": {
+        "buffer": "602", 
+        "region": "614"
+      }
+    }, 
+    {
+      "type_key": "tir.Buffer", 
+      "attrs": {
+        "axis_separators": "612", 
+        "buffer_type": "1", 
+        "data": "603", 
+        "data_alignment": "64", 
+        "dtype": "int8", 
+        "elem_offset": "613", 
+        "name": "604", 
+        "offset_factor": "1", 
+        "shape": "608", 
+        "span": "0", 
+        "strides": "611"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "handle", 
+        "name": "604", 
+        "span": "0", 
+        "type_annotation": "605"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "out"
+    }, 
+    {
+      "type_key": "PointerType", 
+      "attrs": {
+        "element_type": "606", 
+        "storage_scope": "607"
+      }
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int8"}
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "global"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [609, 610]
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "768"
+      }
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [615, 617]
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "616", 
+        "min": "520", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "Range", 
+      "attrs": {
+        "extent": "618", 
+        "min": "558", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "store"
+    }, 
+    {
+      "type_key": "tir.IfThenElse", 
+      "attrs": {
+        "condition": "621", 
+        "else_case": "0", 
+        "span": "0", 
+        "then_case": "626"
+      }
+    }, 
+    {
+      "type_key": "tir.LT", 
+      "attrs": {
+        "a": "622", 
+        "b": "625", 
+        "dtype": "bool", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "623", 
+        "b": "536", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "tir.Mul", 
+      "attrs": {
+        "a": "528", 
+        "b": "624", 
+        "dtype": "int32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "32"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "768"
+      }
+    }, 
+    {
+      "type_key": "tir.LetStmt", 
+      "attrs": {
+        "body": "630", 
+        "span": "0", 
+        "value": "558", 
+        "var": "627"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "628", 
+        "span": "0", 
+        "type_annotation": "629"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "col"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "tir.LetStmt", 
+      "attrs": {
+        "body": "643", 
+        "span": "0", 
+        "value": "634", 
+        "var": "631"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "float32", 
+        "name": "632", 
+        "span": "0", 
+        "type_annotation": "633"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "pv"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "float32"}
+    }, 
+    {
+      "type_key": "tir.Call", 
+      "attrs": {
+        "args": "635", 
+        "dtype": "float32", 
+        "op": "250", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [636, 638, 641]
+    }, 
+    {
+      "type_key": "tir.StringImm", 
+      "attrs": {
+        "dtype": "handle", 
+        "span": "0", 
+        "value": "637"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "__fmul_rn"
+    }, 
+    {
+      "type_key": "tir.Cast", 
+      "attrs": {
+        "dtype": "float32", 
+        "span": "0", 
+        "value": "639"
+      }
+    }, 
+    {
+      "type_key": "tir.BufferLoad", 
+      "attrs": {
+        "buffer": "542", 
+        "dtype": "int32", 
+        "indices": "640", 
+        "predicate": "0", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [520, 627]
+    }, 
+    {
+      "type_key": "tir.BufferLoad", 
+      "attrs": {
+        "buffer": "563", 
+        "dtype": "float32", 
+        "indices": "642", 
+        "predicate": "0", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [627]
+    }, 
+    {
+      "type_key": "tir.LetStmt", 
+      "attrs": {
+        "body": "660", 
+        "span": "0", 
+        "value": "647", 
+        "var": "644"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "float32", 
+        "name": "645", 
+        "span": "0", 
+        "type_annotation": "646"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "uv"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "float32"}
+    }, 
+    {
+      "type_key": "tir.Call", 
+      "attrs": {
+        "args": "648", 
+        "dtype": "float32", 
+        "op": "250", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [649, 651, 658]
+    }, 
+    {
+      "type_key": "tir.StringImm", 
+      "attrs": {
+        "dtype": "handle", 
+        "span": "0", 
+        "value": "650"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "__fmul_rn"
+    }, 
+    {
+      "type_key": "tir.Cast", 
+      "attrs": {
+        "dtype": "float32", 
+        "span": "0", 
+        "value": "652"
+      }
+    }, 
+    {
+      "type_key": "tir.Call", 
+      "attrs": {
+        "args": "654", 
+        "dtype": "int32", 
+        "op": "653", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Op", 
+      "repr_str": "tir.shift_right"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [655, 657]
+    }, 
+    {
+      "type_key": "tir.BufferLoad", 
+      "attrs": {
+        "buffer": "100", 
+        "dtype": "int32", 
+        "indices": "656", 
+        "predicate": "0", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [520, 528, 536]
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int32", 
+        "span": "0", 
+        "value": "4"
+      }
+    }, 
+    {
+      "type_key": "tir.BufferLoad", 
+      "attrs": {
+        "buffer": "586", 
+        "dtype": "float32", 
+        "indices": "659", 
+        "predicate": "0", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [627]
+    }, 
+    {
+      "type_key": "tir.BufferStore", 
+      "attrs": {
+        "buffer": "602", 
+        "indices": "670", 
+        "predicate": "0", 
+        "span": "0", 
+        "value": "661"
+      }
+    }, 
+    {
+      "type_key": "tir.Cast", 
+      "attrs": {
+        "dtype": "int8", 
+        "span": "0", 
+        "value": "662"
+      }
+    }, 
+    {
+      "type_key": "tir.Call", 
+      "attrs": {
+        "args": "664", 
+        "dtype": "float32", 
+        "op": "663", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Op", 
+      "repr_str": "tir.nearbyint"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [665]
+    }, 
+    {
+      "type_key": "tir.Max", 
+      "attrs": {
+        "a": "666", 
+        "b": "667", 
+        "dtype": "float32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "FloatImm", 
+      "attrs": {
+        "dtype": "float32", 
+        "span": "0", 
+        "value": "-128"
+      }
+    }, 
+    {
+      "type_key": "tir.Min", 
+      "attrs": {
+        "a": "668", 
+        "b": "669", 
+        "dtype": "float32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "FloatImm", 
+      "attrs": {
+        "dtype": "float32", 
+        "span": "0", 
+        "value": "127"
+      }
+    }, 
+    {
+      "type_key": "tir.Add", 
+      "attrs": {
+        "a": "631", 
+        "b": "644", 
+        "dtype": "float32", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [520, 627]
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Map"
+    }, 
+    {
+      "type_key": "Map"
+    }, 
+    {
+      "type_key": "Map"
+    }, 
+    {
+      "type_key": "tir.IterVar", 
+      "attrs": {
+        "dom": "0", 
+        "iter_type": "1", 
+        "span": "0", 
+        "thread_tag": "678", 
+        "var": "677"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "678", 
+        "span": "0", 
+        "type_annotation": "679"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "threadIdx.x"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "Map"
+    }, 
+    {
+      "type_key": "tir.IterVar", 
+      "attrs": {
+        "dom": "0", 
+        "iter_type": "1", 
+        "span": "0", 
+        "thread_tag": "683", 
+        "var": "682"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "683", 
+        "span": "0", 
+        "type_annotation": "684"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "blockIdx.x"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "Map"
+    }, 
+    {
+      "type_key": "tir.IterVar", 
+      "attrs": {
+        "dom": "0", 
+        "iter_type": "1", 
+        "span": "0", 
+        "thread_tag": "688", 
+        "var": "687"
+      }
+    }, 
+    {
+      "type_key": "tir.Var", 
+      "attrs": {
+        "dtype": "int32", 
+        "name": "688", 
+        "span": "0", 
+        "type_annotation": "689"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "blockIdx.y"
+    }, 
+    {
+      "type_key": "PrimType", 
+      "attrs": {"dtype": "int32"}
+    }, 
+    {
+      "type_key": "Map"
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [100, 209]
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Map"
+    }, 
+    {
+      "type_key": "TupleType", 
+      "attrs": {
+        "fields": "695", 
+        "span": "0"
+      }
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Map", 
+      "data": [
+        9, 
+        322, 
+        6, 
+        347, 
+        18, 
+        586, 
+        21, 
+        602, 
+        15, 
+        563, 
+        3, 
+        187, 
+        12, 
+        542
+      ]
+    }, 
+    {
+      "type_key": "DictAttrs", 
+      "attrs": {"__dict__": "698"}
+    }, 
+    {
+      "type_key": "Map", 
+      "keys": [
+        "estimated_flops", 
+        "tir.noalias", 
+        "global_symbol"
+      ], 
+      "data": [699, 700, 701]
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "int64", 
+        "span": "0", 
+        "value": "150994944"
+      }
+    }, 
+    {
+      "type_key": "IntImm", 
+      "attrs": {
+        "dtype": "bool", 
+        "span": "0", 
+        "value": "1"
+      }
+    }, 
+    {
+      "type_key": "runtime.String", 
+      "repr_str": "uq"
+    }, 
+    {
+      "type_key": "FuncType", 
+      "attrs": {
+        "arg_types": "703", 
+        "ret_type": "694", 
+        "span": "0", 
+        "type_constraints": "705", 
+        "type_params": "704"
+      }
+    }, 
+    {
+      "type_key": "Array", 
+      "data": [5, 8, 11, 14, 17, 20, 23]
+    }, 
+    {
+      "type_key": "Array"
+    }, 
+    {
+      "type_key": "Array"
+    }
+  ], 
+  "b64ndarrays": [], 
+  "attrs": {"tvm_version": "0.19.0"}
+}

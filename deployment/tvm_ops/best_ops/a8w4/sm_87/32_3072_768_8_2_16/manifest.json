@@ -1,0 +1,84 @@
+{
+  "interface": "a8w4",
+  "target": "cuda -arch=sm_87 -max_threads_per_block=1024 -max_shared_memory_per_block=49152",
+  "shape": [
+    32,
+    3072,
+    768,
+    8,
+    2,
+    16
+  ],
+  "kernels": {
+    "maskgen": {
+      "tir_sha256": "e6d9988c318f91a18ef091b2e24475b328d0c8cde3d257aebbc33b7c47ac1cd1",
+      "implementation": "tiled_dp4a",
+      "threads_per_block": 32,
+      "median_us": {
+        "C1": 5.92671,
+        "C2": 5.84816
+      }
+    },
+    "pq": {
+      "tir_sha256": "a2b30c6d87f17d5ee92fbe9686c67983159ba27e349f8a35ad7dde5100e2dc92",
+      "implementation": "vector_pq",
+      "threads_per_block": 128,
+      "median_us": {
+        "C1": 32.56795
+      }
+    },
+    "uq": {
+      "tir_sha256": "2a61873b3083fd74432e1a871c9746503edac2d4f2abe2c82765ddd0fbd52e45",
+      "implementation": "fused_ballot_dp4a",
+      "warps": 8,
+      "cols": 3,
+      "unroll": 32,
+      "threads_per_block": 256,
+      "median_us": {
+        "C1": 32.5872
+      }
+    },
+    "pq_final": {
+      "tir_sha256": "aa847d91925819d1b4a638932c882da969169ede39841f65e2b1e2c561465cac",
+      "implementation": "vector_pq",
+      "threads_per_block": 128,
+      "median_us": {
+        "C2": 32.4304
+      }
+    },
+    "mask_shared_c1": {
+      "tir_sha256": "fbd7b22ab06c387e77bae5130534798fc51c16acf235a503ecad24f3e8452bdb",
+      "implementation": "mma_m16n8k32",
+      "threads_per_block": 128,
+      "median_us": {
+        "C1": 5.07583
+      }
+    },
+    "mask_shared_c2": {
+      "tir_sha256": "d7b03e8ddaffa905db21ad8b36c449a48248885dcf095dd667fd37f63124c670",
+      "implementation": "mma_m16n8k32",
+      "threads_per_block": 128,
+      "median_us": {
+        "C2": 4.81839
+      }
+    },
+    "pq_route_c2": {
+      "tir_sha256": "94242333af13f5bcec21f1094944e89d6e01ce4c750528b40dcad284c08956c6",
+      "implementation": "vector_pq",
+      "threads_per_block": 128,
+      "median_us": {
+        "C2": 26.616
+      }
+    },
+    "uq_legacy": {
+      "tir_sha256": "1a6301d9ece77aee02f99d1ca3643f19dd3b6bad6e1059fa6d71e5873eda77c6",
+      "median_us": {
+        "C1": 110.3392
+      },
+      "implementation": "vector_w4_dp4a_128",
+      "threads_per_block": 128
+    }
+  },
+  "device": "Jetson Orin Nano",
+  "tvm_version": "0.19.0"
+}

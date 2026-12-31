@@ -1,0 +1,62 @@
+{
+  "interface": "a8w4",
+  "shape": [
+    128,
+    3072,
+    768,
+    8,
+    2,
+    16
+  ],
+  "target": "cuda -keys=cuda,gpu -arch=sm_87 -max_num_threads=1024 -max_shared_memory_per_block=49152 -max_threads_per_block=1024 -thread_warp_size=32",
+  "kernels": {
+    "maskgen": {
+      "implementation": "current",
+      "threads_per_block": 32,
+      "tir_sha256": "abdf60d6ef2969a6aebad3934dc504a7fe7dca3cf442aa5a31dc3409e4bc606c",
+      "median_us": {
+        "current": 9.715200000000001,
+        "metaschedule": 104.98555
+      },
+      "trials": 8,
+      "device": "Orin",
+      "tvm_version": "0.19.0"
+    },
+    "pq": {
+      "implementation": "current",
+      "threads_per_block": 128,
+      "tir_sha256": "18672072f925cb8957ab2851ba22933964ddc3c0ec43f94160c231f0d8ef850d",
+      "median_us": {
+        "current": 100.056,
+        "metaschedule": 277.90560000000005
+      },
+      "trials": 8,
+      "device": "Orin",
+      "tvm_version": "0.19.0"
+    },
+    "uq": {
+      "implementation": "current",
+      "threads_per_block": 256,
+      "tir_sha256": "b333cfe0507a396047c5e5710c4a1bac1cdaa60f641c28b3d47498f6372cb384",
+      "median_us": {
+        "current": 96.86080000000001,
+        "metaschedule": 98.8304
+      },
+      "trials": 8,
+      "device": "Orin",
+      "tvm_version": "0.19.0"
+    },
+    "pq_final": {
+      "implementation": "current",
+      "threads_per_block": 128,
+      "tir_sha256": "e063113a9dadcd50c80d94e060e21323aec07d4f093beff8421567a22c35cfab",
+      "median_us": {
+        "current": 101.5264,
+        "metaschedule": 282.62874999999997
+      },
+      "trials": 8,
+      "device": "Orin",
+      "tvm_version": "0.19.0"
+    }
+  }
+}

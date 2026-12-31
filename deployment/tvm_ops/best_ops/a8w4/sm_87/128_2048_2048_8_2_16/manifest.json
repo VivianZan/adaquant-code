@@ -1,0 +1,45 @@
+{
+  "interface": "a8w4",
+  "shape": [
+    128,
+    2048,
+    2048,
+    8,
+    2,
+    16
+  ],
+  "target": "cuda -arch=sm_87",
+  "device": "Orin",
+  "tvm_version": "0.19.0",
+  "kernels": {
+    "uq": {
+      "implementation": "vec_8_4_0",
+      "threads_per_block": 256,
+      "median_us": 130.76525,
+      "tir_sha256": "82586874fef965b9eda85a68fddd559b8fc31c5486e3ae1047ba14b9ce0c0c5c"
+    },
+    "mask_shared_c1": {
+      "implementation": "mma_m16n8k32",
+      "threads_per_block": 128,
+      "tir_sha256": "a614160d43e160c1df71c005698a8a7f2972762a501b7bf0c3279663e0d23f8e"
+    },
+    "mask_shared_c2": {
+      "implementation": "mma_m16n8k32",
+      "threads_per_block": 128,
+      "tir_sha256": "f6468a3663f0951c1040195ad74fb019aa67ab5cd10f6788bf805b30b1d6edc9"
+    },
+    "pq_route_c2": {
+      "implementation": "packed_u16_pair",
+      "config": [
+        32,
+        32,
+        4,
+        0,
+        2,
+        16
+      ],
+      "threads_per_block": 1024,
+      "tir_sha256": "70b5021ee525832285f7ee750edcf34c43c6c9fe93e1f147e0405c7e822bc6bd"
+    }
+  }
+}
